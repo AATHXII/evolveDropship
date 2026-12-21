@@ -1,0 +1,114 @@
+[
+ {
+  "key": "origins",
+  "name": "Origins Program ($0-$100k/month)",
+  "short": "Origins",
+  "lessons": 131,
+  "modules": 14,
+  "hours": 30.8
+ },
+ {
+  "key": "evolve",
+  "name": "Evolve",
+  "short": "Evolve",
+  "lessons": 178,
+  "modules": 15,
+  "hours": 30.7
+ },
+ {
+  "key": "copywriting",
+  "name": "Evolve Copywriting",
+  "short": "Copywriting",
+  "lessons": 84,
+  "modules": 15,
+  "hours": 17.4
+ },
+ {
+  "key": "q4",
+  "name": "Evolve Q4 (2026)",
+  "short": "Q4 2026",
+  "lessons": 24,
+  "modules": 2,
+  "hours": 4.8
+ },
+ {
+  "key": "finance",
+  "name": "Evolve Finance",
+  "short": "Finance",
+  "lessons": 9,
+  "modules": 9,
+  "hours": 0.8
+ },
+ {
+  "key": "supply",
+  "name": "Evolve Supply Chain Program",
+  "short": "Supply Chain",
+  "lessons": 15,
+  "modules": 15,
+  "hours": 9.2,
+  "c1": "#3a1f06",
+  "c2": "#e8833a",
+  "cover": "SUPPLY CHAIN",
+  "sub": "Suppliers & manufacturing"
+ },
+ {
+  "key": "dubai",
+  "name": "Team Building, Systems, Hiring - Mastermind Record",
+  "short": "Mastermind",
+  "lessons": 1,
+  "modules": 1,
+  "hours": 1.7,
+  "c1": "#2a1b4d",
+  "c2": "#9b6bff",
+  "cover": "MASTERMIND",
+  "sub": "Dubai: team, systems, hiring"
+ },
+ {
+  "key": "yap",
+  "name": "$100k/Day Podcast",
+  "short": "Podcast",
+  "lessons": 1,
+  "modules": 1,
+  "hours": 1.4,
+  "c1": "#4a0f1d",
+  "c2": "#ff5d73",
+  "cover": "PODCAST",
+  "sub": "$100k/Day with Spencer & Shaun"
+ },
+ {
+  "key": "archive",
+  "name": "Evolve - Archive",
+  "short": "Archive",
+  "lessons": 50,
+  "modules": 8,
+  "hours": 7.0,
+  "c1": "#1f2329",
+  "c2": "#7d8a99",
+  "cover": "ARCHIVE",
+  "sub": "Older Evolve lessons"
+ },
+ {
+  "key": "ohneis",
+  "name": "Ohneis AI Systems",
+  "short": "Ohneis",
+  "lessons": 215,
+  "modules": 36,
+  "hours": 1.6,
+  "c1": "#062b2a",
+  "c2": "#2fd0b5",
+  "cover": "OHNEIS",
+  "sub": "AI creative systems & clients"
+ },
+ {
+  "key": "cro",
+  "name": "Evolve CRO",
+  "short": "CRO",
+  "lessons": 120,
+  "modules": 9,
+  "hours": 11.0,
+  "c1": "#10243f",
+  "c2": "#4aa3ff",
+  "cover": "CRO",
+  "sub": "Conversion rate optimization"
+ }
+]
